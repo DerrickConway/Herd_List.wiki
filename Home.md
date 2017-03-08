@@ -1,6 +1,6 @@
 # Welcome to my the Final-year-project
 
-## Intro
+## Herd List
 ### I have designed a application in the farming sector.
 
 ### [Design Document](https://github.com/DerrickConway/Herd_List/wiki/Design-Document)
