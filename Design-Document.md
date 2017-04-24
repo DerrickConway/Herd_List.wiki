@@ -1,3 +1,5 @@
+### My Idea for project
+
 In this Design Document is a detailed technical document. It is intended to provide doth user and developer with background information for the system. It provides information on the system from two perspectives.
 
 The first detail is the finished product.
