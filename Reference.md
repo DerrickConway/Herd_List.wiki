@@ -1,9 +1,9 @@
 ### Reference
 
-*Videos on how to use ionic 2 with a database
-https://www.youtube.com/watch?v=fdcDgFZFQHQ
-https://www.youtube.com/watch?v=KSDHyBkQEIg
-https://www.youtube.com/watch?v=bAqAuegNoD4&t=907s
+* Videos on how to use ionic 2 with a database  
+https://www.youtube.com/watch?v=fdcDgFZFQHQ  
+https://www.youtube.com/watch?v=KSDHyBkQEIg  
+https://www.youtube.com/watch?v=bAqAuegNoD4&t=907s  
 * how to use ionic commands
 https://ionicframework.com/docs/cli/
 * how to use angular with ionic
