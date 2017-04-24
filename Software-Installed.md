@@ -8,6 +8,13 @@
 
 ### To install Node and npm you need to download from this website
 https://nodejs.org/en/
+* download windows installer
+* run installer
+* Follow the prompts in the installer (Accept the license agreement, click the NEXT button a bunch of times and accept the default installation settings).
+* Restart your computer
+* Test Node, type in command prompt Terminal node -v. it should print verion of node
+* Test NPM, Type in command prompt  Terminal npm -v. it should print version of npm.
+
 I already have Node and Npm installed from a previous project. 
 
 commands for installation of ionic, cordova, type script.
