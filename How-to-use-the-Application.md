@@ -35,5 +35,15 @@ just click on get started for free.
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step4.png">  
 
+## Edit function
+To edit one of the herds slots. 
+click on the slot you you like to edit and slide left and click on edit.
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8E-Edit%20step1.png">   
+
+you can edit just one column or you can change all columns.
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8E-%20Edit%20step2.png">  
+
 
 
