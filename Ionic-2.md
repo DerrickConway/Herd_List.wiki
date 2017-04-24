@@ -1,4 +1,4 @@
-# Installing Ionic  
+# Installing Ionic 2  
 
 <img src ="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/2017-04-24%2012_47_44-ionic.io_2.png">  
  
