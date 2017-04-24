@@ -6,6 +6,8 @@
 ## Cordova.
 ## Type Script
 
+### To install Node and npm you need to download from this website
+https://nodejs.org/en/
 I already have Node and Npm installed from a previous project. 
 
 commands for installation of ionic, cordova, type script.
