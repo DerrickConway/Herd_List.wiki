@@ -32,18 +32,28 @@ just click on get started for free.
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step3.png">  
 
 ### You can see the data has been successfully saved to the database.
+In the database it automatically an id key for the data.
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step4.png">  
 
 ## Edit function
 To edit one of the herds slots. 
 click on the slot you you like to edit and slide left and click on edit.
+I have just clicked on the clot that i just created.
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8E-Edit%20step1.png">   
 
-you can edit just one column or you can change all columns.
+### you can edit just one column or you can change all columns. and click save.
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8E-%20Edit%20step2.png">  
+
+### information has been changed successfully.
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8E-Edit%20step3.png">  
+
+### now to check that the database hase been updated.
+
+img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20-Edit%20firebase%20updated.png">
 
 
 
