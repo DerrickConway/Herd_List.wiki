@@ -2,8 +2,16 @@
 
 ### I this section is some screen shots of how to us the application that are easy to follow and understand.
 
-## When you start the application you will be greeted this screen.
+### When you start the application you will be greeted this screen.
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Eimaage%201.png">   
 
-## Click the pulse on the top right corner of the application to add to the herd list.
+### Click the pulse on the top right corner of the application to add to the herd list.
+
+<img width="200" height=""200 src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Eimaage%201.png">  
+###  Enter herd information and save it.
+
+<img scr="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Estep3.png">  
+
+###  thats it, it has been successfull been save to the the herd list.
+to check it has been save to the data base you need to go to your goolgle firebase account. It is very straght foreword to just crate one through your gmail account.
