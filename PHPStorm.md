@@ -2,7 +2,10 @@
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/JetBrains%20PhpStorm.png">  
 
-JetBrains PhpStorm is a commercial, cross-platform IDE for PHP built on JetBrains' IntelliJ IDEA platform. PhpStorm provides an editor for PHP, HTML and JavaScript with on-the-fly code analysis, error prevention and automated refactorings for PHP and JavaScript code.
+I chose to use JetBrains PhpStorm as my text editor as i have used another version of it call JetBrains PCharm in another 
+module using ionic 1 with it to make a single page application.  
+  
+JetBrains PhpStorm is a commercial, cross-platform IDE for PHP built on JetBrains' IntelliJ IDEA platform. PhpStorm provides an editor for PHP, HTML and JavaScript with on-the-fly code analysis, error prevention and automated refactorings for PHP and JavaScript code.  
 It includes a full-fledged SQL editor with editable query results.
 PhpStorm is built on IntelliJ IDEA, which is written in Java. Users can extend the IDE by installing plugins created for the IntelliJ Platform or write their own plugins.
 
