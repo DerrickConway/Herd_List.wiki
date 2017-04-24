@@ -2,6 +2,7 @@
 
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/JetBrains%20PhpStorm.png">  
 
+
 I chose to use JetBrains PhpStorm as my text editor as i have used another version of it call JetBrains PCharm in another 
 module using ionic 1 with it to make a single page application.  
   
