@@ -15,4 +15,25 @@
 <img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Estep3.png">  
 
 ###  thats it, it has been successfull been save to the the herd list.
-to check it has been save to the data base you need to go to your goolgle firebase account. It is very straght foreword to just crate one through your gmail account.
+
+To check it has been save to the data base you need to go to your goolgle firebase account. It is very straght foreword to just crate one through your gmail account. 
+
+### checking firebase database.
+just click on get started for free.
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step1.png">  
+
+### click on my-herdlist database that i created.
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step2.png">  
+
+### click on databases
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step3.png">  
+
+### You can see the data has been successfully saved to the database.
+
+<img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Firebase%20step4.png">  
+
+
+
