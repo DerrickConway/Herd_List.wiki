@@ -8,7 +8,7 @@
 
 ### Click the pulse on the top right corner of the application to add to the herd list.
 
-<img width="200" height=""200 src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Eimaage%201.png">  
+<img width="200" height="200" src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Eimaage%201.png">  
 ###  Enter herd information and save it.
 
 <img scr="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Estep3.png">  
