@@ -1,8 +1,10 @@
 # Welcome to my the Final-year-project
 
-## Herd List  
 ### Derrick Conway G00328406
 ### Creating a application in the farming sector.
+## Herd List  
+
+
 
 ### [Design Document](https://github.com/DerrickConway/Herd_List/wiki/Design-Document)
 ### [Google Firebase](https://github.com/DerrickConway/Herd_List/wiki/Google-Firebase)
