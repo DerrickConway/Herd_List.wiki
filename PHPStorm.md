@@ -6,7 +6,7 @@ JetBrains PhpStorm is a commercial, cross-platform IDE for PHP built on JetBrain
 It includes a full-fledged SQL editor with editable query results.
 PhpStorm is built on IntelliJ IDEA, which is written in Java. Users can extend the IDE by installing plugins created for the IntelliJ Platform or write their own plugins.
 
-All features available in WebStorm are included in PhpStorm,[5] which adds support for PHP and databases.[6] WebStorm ships with pre-installed JavaScript plugins (such as for Node.js), which are available for PhpStorm as well at no cost.
+All features available in WebStorm are included in PhpStorm, which adds support for PHP and databases. WebStorm ships with pre-installed JavaScript plugins (such as for Node.js), which are available for PhpStorm as well at no cost.
 
 ### JavaScript, CSS and HTML features[edit]
 * Code completion for JavaScript, HTML and CSS (for tags, keywords, labels, variables, parameters and functions).
