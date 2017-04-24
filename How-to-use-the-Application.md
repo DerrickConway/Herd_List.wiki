@@ -75,4 +75,6 @@ I just selected the one i just edit.
 ### check firebase database that its deleted
 
 in the firebase database it deletes the data and it also deletes it id key.
-img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20-%20Delete%20form%20firebase%20step4.png">
+img src="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20-%20Delete%20form%20firebase%20step4.png">  
+
+### And that's it folks, thats how my application works. thanks for viewing it.
