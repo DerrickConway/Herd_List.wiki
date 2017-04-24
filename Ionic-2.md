@@ -5,7 +5,8 @@
  Ionic 2 apps are created and developed primarily through the Ionic command line utility (the “CLI”), and use Cordova to build and deploy as a native app. This means you need to install a few utilities to get developing.  
 ### Ionic 2 and Cordova  
 To create Ionic 2 projects, you’ll need to install the latest version of the ionic 2 and Cordova. Before you do that, you’ll need a recent version of Node.js. Download the installer for Node.js 6 or greater and then proceed to install the Ionic ionic2 and Cordova for native app development:
-### $ npm install -g ionic cordova
-### You may need to add “sudo” in front of these commands to install the utilities globally
+* place in the command prompt terminal: $ npm install -g ionic cordova
+You may need to add “sudo” in front of these commands to install the utilities globally
 ### Once that’s done, create your first Ionic app:
-### $ ionic start cutePuppyPics --v2
+place in the command prompt terminal: $ ionic start cutePuppyPics --v2  
+this will create your first project.
