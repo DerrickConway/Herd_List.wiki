@@ -1,17 +1,17 @@
-The software needed to install for my Project are:
+## The software needed to install for my Project are:
 
-Node.
-NPM.
-Ionic 2.
-Cordova.
-Type Script
+# Node.
+# NPM.
+# Ionic 2.
+# Cordova.
+# Type Script
 
 I already have Node and Npm installed from a previous project. 
 
 commands for installation of ionic, cordova, type script.
-npm install -g ionic@latest = this command will install the latest ionic 2 version
-npm install -g cordova = you need this to run ionic
-npm install -g typescript 
+type: npm install -g ionic@latest [ this command will install the latest ionic 2 version ]
+type: npm install -g cordova [ you need this to run ionic ]
+type:  npm install -g typescript 
 
 To install this software you need to install this through your command prompt.
 
