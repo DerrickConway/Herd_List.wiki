@@ -12,7 +12,7 @@
 
 ###  Enter herd information and save it.
 
-<img width="400" height="400" scr="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Estep3.png">  
+<img scr="https://github.com/DerrickConway/Herd_List/blob/master/HerdList/HerdList_image/Herd%20List%20%E2%80%8Estep3.png">  
 
 ###  thats it, it has been successfull been save to the the herd list.
 to check it has been save to the data base you need to go to your goolgle firebase account. It is very straght foreword to just crate one through your gmail account.
